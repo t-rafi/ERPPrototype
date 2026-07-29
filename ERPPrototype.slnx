@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ERPLib/ERPLib.csproj" Id="59d63482-e648-45ef-8f35-b9eda92d2a37" />
+  <Project Path="ERPPrototypeWeb/ERPPrototypeWeb.csproj" Id="00f3572b-ed3a-476b-a4e8-6af567059438" />
+</Solution>
